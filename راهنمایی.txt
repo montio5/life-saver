@@ -1,0 +1,11 @@
+admin-admin-> admin of the website
+a-a->  a usual user
+
+admin can:
+add/remove animal
+add/remove/accept/reject article
+remove user
+
+user->
+add article
+remove his article
